@@ -1,4 +1,4 @@
-## scRNA-seq processing workflow
+# scRNA-seq processing workflow
 
 ### QC, doublet removal, and pre-processing for each scRNA-seq sample
 
@@ -14,10 +14,10 @@ After QC, doublet removal, and pre-processing for each sample, clustering was pe
 * [scripts/Sumbit-Individual_Samples_scRNA-QC_DoubletRemoval_Preprocessing.sh](scripts/Sumbit-Individual_Samples_scRNA-QC_DoubletRemoval_Preprocessing.sh)
 * [scripts/Individual_Samples_scRNA-QC_DoubletRemoval_Preprocessing.R](scripts/Individual_Samples_scRNA-QC_DoubletRemoval_Preprocessing.R)
 
-## scATAC-seq processing workflow
+# scATAC-seq processing workflow
 
 In progress
 
-## Figure 1 plotting 
+# Figure 1 plotting 
 
 In progress
