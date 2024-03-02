@@ -1,4 +1,4 @@
-## scRNA-seq processing workflow
+## 1) scRNA-seq processing workflow
 
 ### QC, doublet removal, and pre-processing for each scRNA-seq sample:
 
@@ -75,7 +75,7 @@ To analyze the scRNA-seq cells from all patient samples, we merged the Seurat ob
 * [scripts/Patient_Samples_scRNA-Merge_And_ReCluster.sh](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/01642a975843c3b52b3a12115aad0be8586eb7e4/scripts/Patient_Samples_scRNA-Merge_And_ReCluster.sh)
 * [scripts/Patient_Samples_scRNA-Merge_And_ReCluster.R](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/01642a975843c3b52b3a12115aad0be8586eb7e4/scripts/Patient_Samples_scRNA-Merge_And_ReCluster.R)
 
-## scATAC-seq processing and integration with scRNA-seq
+## 2) scATAC-seq processing and integration with scRNA-seq
 
 ### QC and doublet removal for each scATAC-seq sample:
 
@@ -95,7 +95,7 @@ To analyze the scATAC-seq cells from all patient samples, we screened for scATAC
 * [scripts/Patient_Samples_scATAC-Transfer_Labels_from_scRNA.sh](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/01642a975843c3b52b3a12115aad0be8586eb7e4/scripts/Patient_Samples_scATAC-Transfer_Labels_from_scRNA.sh)
 * [scripts/Patient_Samples_scATAC-Transfer_Labels_from_scRNA.R](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/01642a975843c3b52b3a12115aad0be8586eb7e4/scripts/Patient_Samples_scATAC-Transfer_Labels_from_scRNA.R)
 
-## Figure 1 plotting 
+## 3) Figure 1 plotting 
 To visualize the multi-patient scRNA-seq and scATAC-seq datasets, we plotted the UMAP plots for each and generated proportion bar charts showing the composition of each cell type cluster in scRNA-seq and each inferred cell type cluster in scATAC-seq (in terms of patient makeup, inferCNV status, and predicted subtype). The Slurm and R scripts below were used to generate these UMAP plots and proportion bar charts:
 
 * [scripts/Full_Cohort_Results.sh](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/01642a975843c3b52b3a12115aad0be8586eb7e4/scripts/Full_Cohort_Results.sh)
