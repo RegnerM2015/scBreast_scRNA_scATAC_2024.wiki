@@ -60,7 +60,7 @@ As performed by [Wu et al.](https://www.nature.com/articles/s41588-021-00911-1),
 * [scripts/Submit-Individual_Samples_scRNA-inferCNV_CancerCellDetection.sh](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/01642a975843c3b52b3a12115aad0be8586eb7e4/scripts/Submit-Individual_Samples_scRNA-inferCNV_CancerCellDetection.sh)
 * [scripts/Individual_Samples_scRNA-inferCNV_CancerCellDetection.R](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/01642a975843c3b52b3a12115aad0be8586eb7e4/scripts/Individual_Samples_scRNA-inferCNV_CancerCellDetection.R)
 
-### Molecular subtype prediction for putative cancer cells using SCSubtype:
+### Molecular subtype prediction for putative cancer cells identified in each scRNA-seq BC patient sample using SCSubtype:
 
 We next predicted the molecular subtype (Basal, Her2-enriched, Luminal A, or Luminal B) for each putative cancer cell labeled as 'inferCNV high' using the SCSubtype method described by [Wu et al.](https://www.nature.com/articles/s41588-021-00911-1). Essentially, this procedure calculates subtype-specific gene signature enrichment scores for each putative cancer cell and classifies each cell as Basal, Her2-enriched, Luminal A, or Luminal B, based on the highest signature enrichment score for each cell. The Slurm and R scripts below were used to download the SCSubtype training data and run the SCSubtype algorithm on the putative cancer cells identified in each scRNA-seq BC patient sample:
 
