@@ -21,8 +21,8 @@ cellranger mkfastq --id=H2YT7BGXB \
                    --qc \
                    --localcores=16
 ```
-
 Run `cellranger count` for Patient 5 with refdata-cellranger-GRCh38-3.0.0:
+
 `/scripts/example_cellranger_count-patient_5.sh`
 ```
 #!/usr/bin/env bash
@@ -43,8 +43,8 @@ cellranger count  --id=HT-35A4AL-RNA_MAY2019_G5_Update \
                       --localcores=16 \
                       --localmem=80
 ```
-
 Run `cellranger count` for Patient 7 with refdata-cellranger-GRCh38-3.0.0:
+
 `/scripts/example_cellranger_count-patient_7.sh`
 ```
 #!/usr/bin/env bash
@@ -65,7 +65,6 @@ cellranger count  --id=HT-35EE8L-RNA_MAY2019_G6_Update \
                       --localcores=16 \
                       --localmem=80
 ```
-
 ## Cell Ranger ATAC (version 1.2.0)
 Demultiplex Illumina base calls into FASTQ files with `cellranger-atac mkfastq`:
 
@@ -89,7 +88,6 @@ cellranger-atac mkfastq --id=H2NFLBGXB \
                         --qc \
                         --localcores=16
 ```
-
 Run `cellranger-atac count` for Patient 5 with refdata-cellranger-atac-GRCh38-1.2.0:
 
 `/scripts/example_cellranger_atac_count-patient_5.sh`
@@ -111,7 +109,6 @@ cellranger-atac count --id=HT-35A4AL-ATAC_MAY2019_A5_Update \
                       --sample=HT-35A4AL-ATAC_MAY2019_A5 \
                       --localcores=16
 ```
-
 Run `cellranger-atac count` for Patient 7 with refdata-cellranger-atac-GRCh38-1.2.0:
 
 `/scripts/example_cellranger_atac_count-patient_7.sh`
