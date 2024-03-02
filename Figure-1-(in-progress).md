@@ -53,11 +53,20 @@ Next, for each scRNA-seq patient dataset, we performed the CCA-based label trans
 * [scripts/Submit-Individual_Samples_scRNA-CellTypeAnnotation.sh](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/01642a975843c3b52b3a12115aad0be8586eb7e4/scripts/Submit-Individual_Samples_scRNA-CellTypeAnnotation.sh)
 * [scripts/Individual_Samples_scRNA-CellTypeAnnotation.R](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/01642a975843c3b52b3a12115aad0be8586eb7e4/scripts/Individual_Samples_scRNA-CellTypeAnnotation.R)
 
-### Cancer cell prediction within each scRNA-seq breast cancer patient sample:
-In progress
+### Cancer cell prediction within each scRNA-seq breast cancer (BC) patient sample:
+
+As performed by [Wu et al.](https://www.nature.com/articles/s41588-021-00911-1), we used [inferCNV](https://github.com/broadinstitute/inferCNV/wiki) to estimate CNV scores for the epithelial cells identified in each BC patient sample. Essentially, this procedure classified each epithelial cell into one of three groups: 'inferCNV high', 'ambiguous', or 'inferCNV low'. Cells classified as 'inferCNV high' were deemed putative cancer cells. The Slurm and R scripts below were used to run inferCNV for each scRNA-seq BC patient sample and classify epithelial cells as 'inferCNV high', 'ambiguous', or 'inferCNV low':
+
+* [scripts/Submit-Individual_Samples_scRNA-inferCNV_CancerCellDetection.sh](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/01642a975843c3b52b3a12115aad0be8586eb7e4/scripts/Submit-Individual_Samples_scRNA-inferCNV_CancerCellDetection.sh)
+* [scripts/Individual_Samples_scRNA-inferCNV_CancerCellDetection.R](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/01642a975843c3b52b3a12115aad0be8586eb7e4/scripts/Individual_Samples_scRNA-inferCNV_CancerCellDetection.R)
 
 ### Molecular subtype prediction for putative cancer cells using SCSubtype:
-In progress
+
+We next predicted the molecular subtype (Basal, Her2-enriched, Luminal A, or Luminal B) for each putative cancer cell labeled as 'inferCNV high' using the SCSubtype method described by [Wu et al.](https://www.nature.com/articles/s41588-021-00911-1). Essentially, this procedure calculates subtype-specific gene signature enrichment scores for each putative cancer cell and classifies each cell as Basal, Her2-enriched, Luminal A, or Luminal B, based on the highest signature enrichment score for each cell. The Slurm and R scripts below were used to download the SCSubtype training data and run the SCSubtype algorithm on the putative cancer cells identified in each scRNA-seq BC patient sample:
+
+* [scripts/get_SCSubtype_training_data.sh]
+* [scripts/Submit-Individual_Samples_scRNA-SCSubtype_Classification.sh](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/01642a975843c3b52b3a12115aad0be8586eb7e4/scripts/Submit-Individual_Samples_scRNA-inferCNV_CancerCellDetection.sh)
+* [scripts/Individual_Samples_scRNA-SCSubtype_Classification.R](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/01642a975843c3b52b3a12115aad0be8586eb7e4/scripts/Individual_Samples_scRNA-inferCNV_CancerCellDetection.R)
 
 ### Merging all patient scRNA-seq samples into one multi-sample scRNA-seq dataset: 
 In progress
