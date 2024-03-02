@@ -1,7 +1,7 @@
 ## Cell Ranger (version 3.1.0)
-
-#### /scripts/example_cellranger_mkfastq-patients_5_and_7.sh
 Demultiplex Illumina base calls into FASTQ files with `cellranger mkfastq`:
+
+`/scripts/example_cellranger_mkfastq-patients_5_and_7.sh`
 ```
 #!/usr/bin/env bash
 
@@ -22,8 +22,8 @@ cellranger mkfastq --id=H2YT7BGXB \
                    --localcores=16
 ```
 
-#### /scripts/example_cellranger_count-patient_5.sh
 Run `cellranger count` for Patient 5 with refdata-cellranger-GRCh38-3.0.0:
+`/scripts/example_cellranger_count-patient_5.sh`
 ```
 #!/usr/bin/env bash
 
@@ -43,8 +43,9 @@ cellranger count  --id=HT-35A4AL-RNA_MAY2019_G5_Update \
                       --localcores=16 \
                       --localmem=80
 ```
-#### /scripts/example_cellranger_count-patient_7.sh
+
 Run `cellranger count` for Patient 7 with refdata-cellranger-GRCh38-3.0.0:
+`/scripts/example_cellranger_count-patient_7.sh`
 ```
 #!/usr/bin/env bash
 
@@ -66,8 +67,9 @@ cellranger count  --id=HT-35EE8L-RNA_MAY2019_G6_Update \
 ```
 
 ## Cell Ranger ATAC (version 1.2.0)
-#### /scripts/example_cellranger_atac_mkfastq-patients_5_and_7.sh
 Demultiplex Illumina base calls into FASTQ files with `cellranger-atac mkfastq`:
+
+`/scripts/example_cellranger_atac_mkfastq-patients_5_and_7.sh`
 ```
 #!/usr/bin/env bash
 
@@ -88,8 +90,9 @@ cellranger-atac mkfastq --id=H2NFLBGXB \
                         --localcores=16
 ```
 
-#### /scripts/example_cellranger_atac_count-patient_5.sh
 Run `cellranger-atac count` for Patient 5 with refdata-cellranger-atac-GRCh38-1.2.0:
+
+`/scripts/example_cellranger_atac_count-patient_5.sh`
 ```
 #!/usr/bin/env bash
 
@@ -108,8 +111,10 @@ cellranger-atac count --id=HT-35A4AL-ATAC_MAY2019_A5_Update \
                       --sample=HT-35A4AL-ATAC_MAY2019_A5 \
                       --localcores=16
 ```
-#### /scripts/example_cellranger_atac_count-patient_7.sh
+
 Run `cellranger-atac count` for Patient 7 with refdata-cellranger-atac-GRCh38-1.2.0:
+
+`/scripts/example_cellranger_atac_count-patient_7.sh`
 ```
 #!/usr/bin/env bash
 
