@@ -35,7 +35,7 @@ After clustering cells in each scRNA-seq sample, we performed differential gene 
 
 ### Re-processing the Patient 11 scRNA-seq sample:
 
-There were three clusters identified in the Patient 11 scRNA-seq sample that contained cells with an abnormally low mapping rate of reads (flagged by Cell Ranger). Therefore, these clusters were removed from this sample's scRNA-seq dataset. The Slurm and R scripts below were used to remove the low mapping rate clusters, followed by re-processing and re-clustering of the Patient 11 scRNA-seq dataset:
+There were three clusters identified in the Patient 11 scRNA-seq sample that contained cells with an abnormally low mapping rate of reads (flagged by Cell Ranger). Therefore, these clusters were removed from this sample's scRNA-seq dataset. The Slurm and R scripts below were used to remove the low mapping rate clusters, followed by re-processing (normalization, feature selection, PCA, etc.) and re-clustering of the Patient 11 scRNA-seq dataset:
 
 * [scripts/Individual_Samples_scRNA-RemoveLowMappingRatePopulation_Reprocess_3FCDEL.sh](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/01642a975843c3b52b3a12115aad0be8586eb7e4/scripts/Individual_Samples_scRNA-RemoveLowMappingRatePopulation_Reprocess_3FCDEL.sh)
 * [scripts/Individual_Samples_scRNA-RemoveLowMappingRatePopulation_Reprocess_3FCDEL.R](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/01642a975843c3b52b3a12115aad0be8586eb7e4/scripts/Individual_Samples_scRNA-RemoveLowMappingRatePopulation_Reprocess_3FCDEL.R)
@@ -69,7 +69,11 @@ We next predicted the molecular subtype (Basal, Her2-enriched, Luminal A, or Lum
 * [scripts/Individual_Samples_scRNA-SCSubtype_Classification.R](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/01642a975843c3b52b3a12115aad0be8586eb7e4/scripts/Individual_Samples_scRNA-SCSubtype_Classification.R)
 
 ### Merging all patient scRNA-seq samples into one multi-sample scRNA-seq dataset: 
-In progress
+
+To analyze the scRNA-seq cells from all patient samples, we merged the Seurat objects from all patient samples into one multi-sample Seurat object. This multi-sample scRNA-seq dataset was re-processed (normalization, feature selection, PCA, etc.) and clustered. The resulting clusters were annotated based on their majority cell type label (derived from the cell type cluster labels annotated in each patient dataset). The Slurm and R scripts below were used to merge Seurat objects from all patient samples, re-process (normalization, feature selection, PCA, etc.), and perform clustering of the multi-sample scRNA-seq dataset:
+
+* [scripts/Patient_Samples_scRNA-Merge_And_ReCluster.sh](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/01642a975843c3b52b3a12115aad0be8586eb7e4/scripts/Patient_Samples_scRNA-Merge_And_ReCluster.sh)
+* [scripts/Patient_Samples_scRNA-Merge_And_ReCluster.R](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/01642a975843c3b52b3a12115aad0be8586eb7e4/scripts/Patient_Samples_scRNA-Merge_And_ReCluster.R)
 
 ## scATAC-seq processing and integration with scRNA-seq
 
