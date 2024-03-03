@@ -31,6 +31,7 @@ The Slurm and R scripts below were used to generate the metacells for each cell 
 
 To visualize the scRNA-seq and scATAC-seq cells in the cell line analysis, we plotted the UMAP plots for each, color-coded by cell line (as performed in the Basal-like and Luminal subtype _patient_ analyses). We visualized the results from the peak-to-gene association analysis by generating proportion bar charts showing the genomic distribution and ENCODE annotation status for Basal-specific, Luminal-specific, and shared peak-to-gene associations (as performed in the Basal-like and Luminal subtype _patient_ analyses).
 
+Next, we performed a comparative analysis. 
 To visualize the overlaps of unique enhancer-regulated genes, unique enhancers, and enhancer-target gene pairs between _in vitro_ and _in vivo_ subtype-specific BC cells, we first screened for intronic/distal peak-to-gene associations with effect sizes greater than zero and then visualized the overlaps in the form of Venn diagrams. 
 
 Similar to the Basal-like and Luminal subtype patient analyses, we performed a gene set over-representation/enrichment analysis of the shared enhancer-regulated genes between _in vitro_ and _in vivo_ subtype-specific BC cells. 
