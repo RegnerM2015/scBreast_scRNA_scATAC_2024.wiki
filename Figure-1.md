@@ -118,7 +118,11 @@ The Slurm and R scripts below were used to screen for scATAC-seq patient cells, 
 * [scripts/Patient_Samples_scATAC-Transfer_Labels_from_scRNA.R](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/01642a975843c3b52b3a12115aad0be8586eb7e4/scripts/Patient_Samples_scATAC-Transfer_Labels_from_scRNA.R)
 
 ## Figure 1 plotting 
-To visualize the multi-patient scRNA-seq and scATAC-seq datasets, we plotted the UMAP plots for each, color-coded by cell type cluster and patient sample of origin. In addition, we generated the proportion bar charts showing the composition of each cell type cluster in scRNA-seq and each inferred cell type cluster in scATAC-seq (in terms of patient makeup, inferCNV status, and predicted subtype). Moreover, we performed a pseudo-bulk transcriptome clustering analysis to infer the nearest normal mammary epithelial cell types for the Basal and Luminal BC subtypes (shown in Supplement). 
+To visualize the multi-patient scRNA-seq and scATAC-seq datasets, we plotted the UMAP plots for each, color-coded by cell type cluster and patient sample of origin. 
+
+In addition, we generated the proportion bar charts showing the composition of each cell type cluster in scRNA-seq and each inferred cell type cluster in scATAC-seq (in terms of patient makeup, inferCNV status, and predicted subtype). 
+
+Moreover, we performed a pseudo-bulk transcriptome clustering analysis to infer the nearest normal mammary epithelial cell types for the Basal and Luminal BC subtypes (shown in Supplement). 
 
 The Slurm and R scripts below were used to perform the pseudo-bulk clustering analysis, shown in Supplement, and generate the UMAP plots as well as the proportion bar charts shown in main Figure 1: 
 
