@@ -1,6 +1,6 @@
 ## scRNA-seq processing 
 
-To analyze the scRNA-seq cells from cell line samples, we merged the Seurat objects from all four cell line samples into one multi-sample Seurat object. This multi-sample scRNA-seq dataset was re-processed (normalization, feature selection, PCA, etc.) 
+To analyze the scRNA-seq cells from cell line samples, we merged the Seurat objects from all four cell line samples into one multi-sample Seurat object. This multi-sample scRNA-seq dataset was then re-processed (normalization, feature selection, PCA, etc.). 
 
 * [scripts/CellLine_Samples_scRNA-Merge_And_ReCluster.sh](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/a5b56687f8ff5c2bde23fde42839ee367887d2b6/scripts/CellLine_Samples_scRNA-Merge_And_ReCluster.sh)
 * [scripts/CellLine_Samples_scRNA-Merge_And_ReCluster.R](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/a5b56687f8ff5c2bde23fde42839ee367887d2b6/scripts/CellLine_Samples_scRNA-Merge_And_ReCluster.R)
