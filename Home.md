@@ -1,6 +1,6 @@
 ## Welcome to the scBreast_scRNA_scATAC_2024 wiki!
 
-Herein, we provide documentation of the code used for the analyses presented in "Defining the Regulatory Logic of Breast Cancer Using Single-Cell Epigenetic And Transcriptome Profiling". Each page on the right describes which scripts were used for generating visuals in each figure. 
+Herein, we provide documentation of the code used for the analyses presented in "Defining the Regulatory Logic of Breast Cancer Using Single-Cell Epigenetic And Transcriptome Profiling". Each page on the right describes which scripts were used in the making of each figure.  
 
 ## Data availability: 
 Processed data will be made publicly available at GEO (https://www.ncbi.nlm.nih.gov/geo/) after publication. 
