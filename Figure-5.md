@@ -1,9 +1,9 @@
 ## scRNA-seq processing 
 
-To analyze the scRNA-seq cells from cell line samples, we subsetted these cells from the multi-patient scRNA-seq dataset shown in main Figure 1. The resulting subset was re-processed (normalization, feature selection, dimensionality reduction, etc.) and clustered. The Slurm and R scripts below were used to perform this subsetting operation followed by re-processing and clustering: 
+To analyze the scRNA-seq cells from cell line samples, we merged the Seurat objects from all four cell line samples into one multi-sample Seurat object. This multi-sample scRNA-seq dataset was re-processed (normalization, feature selection, PCA, etc.) 
 
-* [scripts/Basal_And_TN_Samples_scRNA-Subset_And_ReCluster-TESTING.sh](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/a5b56687f8ff5c2bde23fde42839ee367887d2b6/scripts/Basal_And_TN_Samples_scRNA-Subset_And_ReCluster-TESTING.sh)
-* [scripts/Basal_And_TN_Samples_scRNA-Subset_And_ReCluster-TESTING.R](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/a5b56687f8ff5c2bde23fde42839ee367887d2b6/scripts/Basal_And_TN_Samples_scRNA-Subset_And_ReCluster-TESTING.R)
+* [scripts/CellLine_Samples_scRNA-Merge_And_ReCluster.sh](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/a5b56687f8ff5c2bde23fde42839ee367887d2b6/scripts/CellLine_Samples_scRNA-Merge_And_ReCluster.sh)
+* [scripts/CellLine_Samples_scRNA-Merge_And_ReCluster.R](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/a5b56687f8ff5c2bde23fde42839ee367887d2b6/scripts/CellLine_Samples_scRNA-Merge_And_ReCluster.R)
 
 ## scATAC-seq processing and integration with scRNA-seq
 
