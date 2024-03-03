@@ -6,4 +6,5 @@ R scripts were run in a [Docker](https://www.docker.com/resources/what-container
 docker pull regnerm/scbreast_2023:1.8.0
 ```
 ## Data availability
-Processed data will be made publicly available at GEO (https://www.ncbi.nlm.nih.gov/geo/) after publication. Raw data will be available with controlled access at dbGaP (https://www.ncbi.nlm.nih.gov/gap/).
+Processed data will be made publicly available at GEO (https://www.ncbi.nlm.nih.gov/geo/) after publication. 
+Raw data will be available with controlled access at dbGaP (https://www.ncbi.nlm.nih.gov/gap/).
