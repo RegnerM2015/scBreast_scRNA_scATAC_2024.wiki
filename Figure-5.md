@@ -31,7 +31,13 @@ The Slurm and R scripts below were used to generate the metacells for each cell 
 
 To visualize the scRNA-seq and scATAC-seq cells in the cell line analysis, we plotted the UMAP plots for each, color-coded by cell line (as performed in the Basal-like and Luminal subtype _patient_ analyses). We visualized the results from the peak-to-gene association analysis by generating proportion bar charts showing the genomic distribution and ENCODE annotation status for Basal-specific, Luminal-specific, and shared peak-to-gene associations (as performed in the Basal-like and Luminal subtype _patient_ analyses).
 
-To visualize the overlaps of unique enhancer-regulated genes, unique enhancers, and enhancer-target gene pairs between in vitro and in vivo subtype-specific BC cells, we first screened for intronic/distal peak-to-gene associations with effect sizes greater than zero and then visualized the overlaps in the form of Venn diagrams. 
+To visualize the overlaps of unique enhancer-regulated genes, unique enhancers, and enhancer-target gene pairs between _in vitro_ and _in vivo_ subtype-specific BC cells, we first screened for intronic/distal peak-to-gene associations with effect sizes greater than zero and then visualized the overlaps in the form of Venn diagrams. 
+
+Similar to the Basal-like and Luminal subtype patient analyses, we performed a gene set over-representation/enrichment analysis of the shared enhancer-regulated genes between _in vitro_ and _in vivo_ subtype-specific BC cells. 
+
+We next investigated the distributions of linked genes per enhancer, and vice versa, for _in vitro_ and _in vivo_ subtype-specific BC cells.  We visualized these distributions in histograms and proportion bar charts showing the proportions of enhancers linked to three or more genes and the proportions of genes linked to three or more enhancers for _in vitro_ and _in vivo_ subtype-specific BC cells. 
+
+The Slurm and R scripts below were used to generate the UMAP plots, proportion bar charts of peak-to-gene associations, Venn diagrams, gene set enrichment analysis results, and histograms/proportion bar charts visualizing the distributions of linked genes per enhancer and linked enhancers per gene: 
 
 * [scripts/Cell_Line_Cohort_Results.sh](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/a5b56687f8ff5c2bde23fde42839ee367887d2b6/scripts/Cell_Line_Cohort_Results.sh)
 * [scripts/Cell_Line_Cohort_Results.R](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/a5b56687f8ff5c2bde23fde42839ee367887d2b6/scripts/Cell_Line_Cohort_Results.R)
