@@ -16,7 +16,18 @@ The Slurm and R scripts below were used to screen for scATAC-seq cell line cells
 * [scripts/CellLine_Samples_scATAC-Subset_GeneScoring_DimReduc_TransferLabels_CallPeaks.sh](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/a5b56687f8ff5c2bde23fde42839ee367887d2b6/scripts/CellLine_Samples_scATAC-Subset_GeneScoring_DimReduc_TransferLabels_CallPeaks.sh)
 * [scripts/CellLine_Samples_scATAC-Subset_GeneScoring_DimReduc_TransferLabels_CallPeaks.R](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/a5b56687f8ff5c2bde23fde42839ee367887d2b6/scripts/CellLine_Samples_scATAC-Subset_GeneScoring_DimReduc_TransferLabels_CallPeaks.R)
 
-## Peak-to-gene association analysis in Basal-like and Luminal cell lines 
-In progress
+## Peak-to-gene association analysis in Basal-like and Luminal subtype cell lines 
+
+Similar to the first phase of the differential peak-to-gene association analysis performed in the Basal-like and Luminal subtype _patient_ analyses, we performed independent peak-to-gene association analyses in the Basal-like subtype (HCC1143, SUM149PT) and Luminal subtype cell lines (MCF7, T47D). Again, we constructed metacells for each cell line sample, and within each condition (Basal-like/Luminal), we fitted the following linear mixed-effects model for every peak located within 500 kb of each gene:
+
+  `gene expression ~ peak accessibility + (1|cell line)`
+
+The Slurm and R scripts below were used to generate the metacells for each cell line sample and perform the peak-to-gene association analysis within each condition (Basal-like/Luminal):
+
+* [scripts/scLME_update-metacells-SingFits_OLS-CellLines.sh](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/a5b56687f8ff5c2bde23fde42839ee367887d2b6/scripts/scLME_update-metacells-SingFits_OLS-CellLines.sh)
+* [scripts/scLME_update-metacells-SingFits_OLS-CellLines.R](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/a5b56687f8ff5c2bde23fde42839ee367887d2b6/scripts/scLME_update-metacells-SingFits_OLS-CellLines.R)
+
+
+
 ## Figure 5 plotting
 In progress
