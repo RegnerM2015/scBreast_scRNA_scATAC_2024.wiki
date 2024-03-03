@@ -106,7 +106,9 @@ The Slurm and R scripts below were used to run each sample through the same QC a
 
 ### Creating the multi-patient scATAC-seq dataset and performing label transfer from scRNA-seq:
 
-To analyze the scATAC-seq cells from all patient samples, we screened for scATAC-seq cells derived from patient samples (excluding cell line samples). We then carried out dimensionality reduction and gene scoring before transferring cell type cluster labels from the multi-patient scRNA-seq dataset using Seurat's CCA-based cross-modality integration approach. Note that this strategy also enabled us to annotate the inferCNV status and predicted subtype of each scATAC-seq cell based on the annotations of its nearest neighboring cell in scRNA-seq. 
+To analyze the scATAC-seq cells from all patient samples, we screened for scATAC-seq cells derived from patient samples (excluding cell line samples). 
+
+We then carried out dimensionality reduction and gene scoring before transferring cell type cluster labels from the multi-patient scRNA-seq dataset using Seurat's CCA-based cross-modality integration approach. Note that this strategy also enabled us to annotate the inferCNV status and predicted subtype of each scATAC-seq cell based on the annotations of its nearest neighboring cell in scRNA-seq. 
 
 The Slurm and R scripts below were used to screen for scATAC-seq patient cells, followed by dimensionality reduction, gene scoring, and label transfer from scRNA-seq:
 
