@@ -27,11 +27,7 @@ Differential gene expression and peak accessibility testing were carried out on 
 
 To visualize the scRNA-seq and scATAC-seq cells in the Luminal subtype analysis, we plotted the UMAP plots for each, as performed in the Basal-like subtype analysis. 
 
-We visualized the results from the first phase of the differential peak-to-gene association analysis with proportion bar charts (shown in Supplement), as performed in the Basal-like subtype analysis. 
-
-To visualize the results from the second phase of the differential peak-to-gene association analysis, we plotted the scatter plots of effect sizes for the significant differential peak-to-gene associations (shown in Supplement), as performed in the Basal-like subtype analysis. 
-
-We generated the cancer-specific peak-to-gene association heatmap and performed the gene set over-representation/enrichment analysis, as performed in the Basal-like subtype analysis. 
+We visualized the results from the first phase of the differential peak-to-gene association analysis with proportion bar charts (shown in Supplement), as performed in the Basal-like subtype analysis. To visualize the results from the second phase of the differential peak-to-gene association analysis, we plotted the scatter plots of effect sizes for the significant differential peak-to-gene associations (shown in Supplement), as performed in the Basal-like subtype analysis. We generated the cancer-specific peak-to-gene association heatmap and performed the gene set over-representation/enrichment analysis, as performed in the Basal-like subtype analysis. 
 
 Again, we showed a specific example of a cancer-specific peak-to-gene association by visualizing the browser track of chromatin accessibility and generating the gene expression boxplots in scRNA-seq, as performed in Basal-like subtype analysis, but this time stratified by patient. 
 
