@@ -78,7 +78,7 @@ The Slurm and R scripts below were used to run inferCNV for each scRNA-seq BC pa
 
 We next predicted the molecular subtype (Basal, Her2-enriched, Luminal A, or Luminal B) of each putative cancer cell using the SCSubtype method described by [Wu et al.](https://www.nature.com/articles/s41588-021-00911-1). Essentially, this procedure calculates subtype-specific gene signature enrichment scores for each putative cancer cell and classifies each cell as Basal, Her2-enriched, Luminal A, or Luminal B, based on the highest signature enrichment score for each cell. 
 
-The Slurm and R scripts below were used to download the SCSubtype training data and run the SCSubtype algorithm on the putative cancer cells identified in each scRNA-seq BC patient sample:
+The Slurm and R scripts below were used to source the SCSubtype training data and run the SCSubtype algorithm on the putative cancer cells identified in each scRNA-seq BC patient sample:
 
 * [scripts/get_SCSubtype_training_data.sh](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/01642a975843c3b52b3a12115aad0be8586eb7e4/scripts/get_SCSubtype_training_data.sh)
 * [scripts/Submit-Individual_Samples_scRNA-SCSubtype_Classification.sh](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/01642a975843c3b52b3a12115aad0be8586eb7e4/scripts/Submit-Individual_Samples_scRNA-SCSubtype_Classification.sh)
