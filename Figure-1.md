@@ -1,4 +1,4 @@
-## scRNA-seq processing workflow
+## scRNA-seq processing
 
 ### QC, doublet removal, and pre-processing for each scRNA-seq sample:
 
