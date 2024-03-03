@@ -27,7 +27,9 @@ The Slurm and R scripts below were used to generate the metacells for each cell 
 * [scripts/scLME_update-metacells-SingFits_OLS-CellLines.sh](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/a5b56687f8ff5c2bde23fde42839ee367887d2b6/scripts/scLME_update-metacells-SingFits_OLS-CellLines.sh)
 * [scripts/scLME_update-metacells-SingFits_OLS-CellLines.R](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/a5b56687f8ff5c2bde23fde42839ee367887d2b6/scripts/scLME_update-metacells-SingFits_OLS-CellLines.R)
 
-
-
 ## Figure 5 plotting
-In progress
+
+To visualize the scRNA-seq and scATAC-seq cells in the cell line analysis, we plotted the UMAP plots for each, color-coded by cell line (as performed in the Basal-like and Luminal subtype _patient_ analyses). We visualized the results from the peak-to-gene association analysis by generating proportion bar charts showing the genomic distribution and ENCODE annotation status for Basal-specific, Luminal-specific, and shared peak-to-gene associations (as performed in the Basal-like and Luminal subtype _patient_ analyses).
+
+* [scripts/Cell_Line_Cohort_Results.sh](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/a5b56687f8ff5c2bde23fde42839ee367887d2b6/scripts/Cell_Line_Cohort_Results.sh)
+* [scripts/Cell_Line_Cohort_Results.R](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/a5b56687f8ff5c2bde23fde42839ee367887d2b6/scripts/Cell_Line_Cohort_Results.R)
