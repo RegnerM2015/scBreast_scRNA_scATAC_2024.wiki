@@ -31,8 +31,13 @@ The Slurm and R scripts below were used to generate the metacells for each patie
 * [scripts/scLME_update-metacells-Basal-SingFits_OLS.sh](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/a5b56687f8ff5c2bde23fde42839ee367887d2b6/scripts/scLME_update-metacells-Basal-SingFits_OLS.sh)
 * [scripts/scLME_update-metacells-Basal-SingFits_OLS.R](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/a5b56687f8ff5c2bde23fde42839ee367887d2b6/scripts/scLME_update-metacells-Basal-SingFits_OLS.R)
 
-## Figure 2 plotting
+## Differential gene expression, differential peak accessibility, and Figure 2 plotting
 
-To visualize the scRNA-seq and scATAC-seq cells in the Basal-like subtype analysis, we plotted the UMAP plots for each, color-coded by cell type cluster and patient sample of origin. Next, we visualized the results from the first phase of the differential peak-to-gene association analysis by generating proportion bar charts showing the genomic distribution and ENCODE annotation status for normal-specific, cancer-specific, and shared peak-to-gene associations. To visualize the results from the second phase of the differential peak-to-gene association analysis, we plotted the significant differential peak-to-gene associations (significant change in effect size between conditions) in a scatter plot of their effect sizes in the cancer condition by their effect sizes in the normal condition. The Slurm and R scripts below were used to plot 
+To visualize the scRNA-seq and scATAC-seq cells in the Basal-like subtype analysis, we plotted the UMAP plots for each, color-coded by cell type cluster and patient sample of origin. Next, we visualized the results from the first phase of the differential peak-to-gene association analysis by generating proportion bar charts showing the genomic distribution and ENCODE annotation status for normal-specific, cancer-specific, and shared peak-to-gene associations. To visualize the results from the second phase of the differential peak-to-gene association analysis, we plotted the significant differential peak-to-gene associations (significant change in effect size between conditions) in a scatter plot of their effect sizes in the cancer condition by their effect sizes in the normal condition. 
 
+To identify differentially expressed genes in scRNA-seq and differentially accessible peaks in scATAC-seq, we performed these tests on a pseudo-bulk scale (to overcome pseudoreplication bias) using the DESeq2 R package. 
 
+The Slurm and R scripts below were used to perform the differential gene expression and peak accessibility testing as well as generate the UMAP plots, proportion bar charts, and scatter plots:
+
+* [scripts/Basal_Cohort_Results.sh](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/a5b56687f8ff5c2bde23fde42839ee367887d2b6/scripts/Basal_Cohort_Results.sh)
+* [scripts/Basal_Cohort_Results.R](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/a5b56687f8ff5c2bde23fde42839ee367887d2b6/scripts/Basal_Cohort_Results.R)
