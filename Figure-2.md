@@ -33,4 +33,6 @@ The Slurm and R scripts below were used to generate the metacells for each patie
 
 ## Figure 2 plotting
 
-To visualize 
+To visualize the scRNA-seq and scATAC-seq cells in the Basal-like subtype analysis, we plotted the UMAP plots for each, color-coded by cell type cluster and patient sample of origin. Next, we visualized the results from the first phase of the differential peak-to-gene association analysis by generating proportion bar charts showing the genomic distribution and ENCODE annotation status for normal-specific, cancer-specific, and shared peak-to-gene associations. To visualize the results from the second phase of the differential peak-to-gene association analysis, we plotted the significant differential peak-to-gene associations (significant change in effect size between conditions) in a scatter plot of their effect sizes in the cancer condition by their effect sizes in the normal condition. The Slurm and R scripts below were used to plot 
+
+
