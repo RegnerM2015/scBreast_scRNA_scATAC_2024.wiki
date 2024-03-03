@@ -23,7 +23,7 @@ As performed in the Basal-like subtype analysis, we carried out the differential
 
 ## Differential gene expression, differential peak accessibility, and Figure 4 plotting
 
-Differential gene expression and peak accessibility testing were carried out on a pseudo-bulk scale (to overcome pseudoreplication bias) using the DESeq2 R package, as performed in the Basal-like subtype analysis. 
+Again, differential gene expression and peak accessibility testing were carried out on a pseudo-bulk scale (to overcome pseudoreplication bias) using the DESeq2 R package, as performed in the Basal-like subtype analysis. 
 
 To visualize the scRNA-seq and scATAC-seq cells in the Luminal subtype analysis, we plotted the UMAP plots for each, as performed in the Basal-like subtype analysis. 
 
