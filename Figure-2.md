@@ -1,6 +1,6 @@
-## Subsetting to Basal-like BC, Luminal Progenitor, and Basal Epithelial cells in scRNA-seq 
+## scRNA-seq processing 
 
-## Performing the same subset in scATAC-seq followed by integration with scRNA-seq
+## scATAC-seq processing 
 
 ## Differential peak-to-gene association analysis between Basal-like BC and Luminal Progenitor cells 
 
