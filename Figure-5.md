@@ -1,6 +1,6 @@
 ## scRNA-seq processing 
 
-To analyze the scRNA-seq cells from cell line samples (HCC1143, SUM149PT, MCF7, and T47D), we merged the Seurat objects from all four cell line samples into one multi-sample Seurat object. This multi-sample scRNA-seq dataset was then re-processed (normalization, feature selection, PCA, etc.). 
+To analyze the scRNA-seq cells from cell line samples (HCC1143, SUM149PT, MCF7, and T47D), we merged the Seurat objects from all four cell line samples into one multi-sample Seurat object. This multi-sample scRNA-seq dataset was then re-processed (normalization, feature selection, dimensionality reduction, etc.). 
 
 The Slurm and R scripts below were used to create this multi-sample scRNA-seq dataset comprised of HCC1143, SUM149PT, MCF7, and T47D cells:
 
