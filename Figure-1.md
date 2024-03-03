@@ -42,7 +42,7 @@ There were three clusters identified in the Patient 11 scRNA-seq sample that con
 
 ### Cell type annotation within each scRNA-seq patient sample:
 
-To help annotate the clusters identified within each scRNA-seq patient sample (excluding the cell line samples), we performed a CCA-based label transfer procedure with each patient sample as the 'query' dataset and a large breast cancer scRNA-seq dataset as the 'reference' dataset. 
+To help annotate the clusters identified within each scRNA-seq patient sample (excluding the cell line samples), we used Seurat's CCA-based label transfer procedure with each patient sample as the 'query' dataset and a large breast cancer scRNA-seq dataset as the 'reference' dataset. 
 
 First, we downloaded this reference scRNA-seq dataset from GSE176078 ([Wu et al.](https://www.nature.com/articles/s41588-021-00911-1)) using the following Slurm script:
 
