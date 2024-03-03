@@ -16,6 +16,21 @@ To analyze the Basal-like BC cells from Patients 5 and 6 as well as the luminal 
 
 ## Differential peak-to-gene association analysis 
 
+To perform the differential peak-to-gene association analysis between Basal-like BC and normal luminal progenitor cells, we first created metacells for each patient (i.e. aggregates of similar scATAC-seq cells) to use as more informative observations for the association analyses. As performed in the ArchR R package, peak accessibility and gene expression were summarized for each metacell by summing peak counts and inferred gene expression values across the constituent scATAC-seq cells within each metacell. The resulting metacell gene expression and peak accessibility matrices were normalized to counts per 10,000 and log2-transformed with a pseudo-count of 1. 
 
+The first phase of the differential peak-to-gene association analysis involved performing independent peak-to-gene association analyses for each condition using the following linear mixed-effects model for every peak located within 500 kb of each gene: 
+
+  `gene expression ~ peak accessibility + (1|patient)`
+
+In the second phase, the intronic/distal peak-to-gene associations with a significant effect size in at least one condition were carried forward to quantify the change in effect size between conditions using an interaction term in the same linear mixed-effects model:
+
+  `gene expression ~ peak accessibility + condition + peak accessibility:condition + (1|patient)`
+
+The Slurm and R scripts below were used to generate the metacells for each patient and perform both phases of the differential peak-to-gene association analysis:
+
+* [scripts/scLME_update-metacells-Basal-SingFits_OLS.sh](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/a5b56687f8ff5c2bde23fde42839ee367887d2b6/scripts/scLME_update-metacells-Basal-SingFits_OLS.sh)
+* [scripts/scLME_update-metacells-Basal-SingFits_OLS.R](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/a5b56687f8ff5c2bde23fde42839ee367887d2b6/scripts/scLME_update-metacells-Basal-SingFits_OLS.R)
 
 ## Figure 2 plotting
+
+To visualize 
