@@ -58,6 +58,11 @@ First, we downloaded this reference scRNA-seq dataset from GSE176078 ([Wu et al.
 
 * [scripts/get_reference_data.sh](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/01642a975843c3b52b3a12115aad0be8586eb7e4/scripts/get_reference_data.sh)
 
+We next processed the reference scRNA-seq data in Seurat with and without CCA:
+
+* [scripts/Wu_etal_2021_BRCA_scRNA-CreateSeuratObjectWithCCA.sh](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/main/scripts/Wu_etal_2021_BRCA_scRNA-CreateSeuratObjectWithCCA.sh)
+* [scripts/Wu_etal_2021_BRCA_scRNA-CreateSeuratObjectWithOutCCA.sh](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/main/scripts/Wu_etal_2021_BRCA_scRNA-CreateSeuratObjectWithOutCCA.sh)
+
 Next, for each scRNA-seq patient dataset, we performed the CCA-based label transfer to annotate the clusters based on their majority predicted label. Cluster annotations were verified by calculating cell type-specific gene signature enrichment scores (sourced from [PanglaoDB](https://panglaodb.se)) using Seurat's `AddModuleScore` function. 
 
 The Slurm and R scripts below were used to carry out these cell type annotation procedures for each scRNA patient dataset:
