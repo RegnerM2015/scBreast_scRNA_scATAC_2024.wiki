@@ -8,9 +8,17 @@ Code used for the copy number analyses and CNV landscape plots may be provided u
 
 ## Analysis of CRISPR dependency scores
 
-To evaluate the essentiality of the genes of interest, we visualized the distribution of CRISPR dependency scores in subtype-specific BC cell lines from the DepMap portal. Additionally, to confirm the expression of the genes of interest in the same cell lines, we visualized the levels of expression as measured by RNA-seq (TPM). 
+To evaluate the essentiality of the genes of interest, we visualized the distribution of CRISPR dependency scores in subtype-specific BC cell lines from the DepMap portal. Additionally, to confirm the expression of the genes of interest in the same cell lines, we visualized their levels of expression as measured by RNA-seq (TPM). 
 
-The Slurm and R scripts below were used to generate the dot plots of CRISPR dependency scores and RNA-seq expression box plots for subtype-specific BC cell lines from the DepMap portal
+The Slurm and R scripts below were used to generate the dot plots of CRISPR dependency scores and RNA-seq expression box plots (shown in supplement):
+
+* [scripts/CellLine_Samples_scATAC-Subset_GeneScoring_DimReduc_TransferLabels_CallPeaks.sh](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/a5b56687f8ff5c2bde23fde42839ee367887d2b6/scripts/CellLine_Samples_scATAC-Subset_GeneScoring_DimReduc_TransferLabels_CallPeaks.sh)
+* [scripts/CellLine_Samples_scATAC-Subset_GeneScoring_DimReduc_TransferLabels_CallPeaks.R](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/a5b56687f8ff5c2bde23fde42839ee367887d2b6/scripts/CellLine_Samples_scATAC-Subset_GeneScoring_DimReduc_TransferLabels_CallPeaks.R)
+
+
+
+
+
 
 ## scATAC-seq processing and integration with scRNA-seq
 
