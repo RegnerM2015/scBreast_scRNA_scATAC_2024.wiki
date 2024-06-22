@@ -27,13 +27,13 @@ The Slurm and R scripts below were used to generate the metacells for each cell 
 * [scripts/scLME_update-metacells-SingFits_OLS-CellLines.sh](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/a5b56687f8ff5c2bde23fde42839ee367887d2b6/scripts/scLME_update-metacells-SingFits_OLS-CellLines.sh)
 * [scripts/scLME_update-metacells-SingFits_OLS-CellLines.R](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/a5b56687f8ff5c2bde23fde42839ee367887d2b6/scripts/scLME_update-metacells-SingFits_OLS-CellLines.R)
 
-## Figure 5 plotting
+## Figure 6 plotting
 
 To visualize the scRNA-seq and scATAC-seq cells in the cell line analysis, we plotted the UMAP plots for each, color-coded by cell line (as performed in the Basal-like and Luminal subtype _patient_ analyses). 
 
 We visualized the results from the peak-to-gene association analysis by generating proportion bar charts showing the genomic distribution and ENCODE annotation status for Basal-specific, Luminal-specific, and shared peak-to-gene associations (as performed in the Basal-like and Luminal subtype _patient_ analyses).
 
-Next, we performed a comparative analysis of the peak-to-gene associations identified in the patient analyses (_in vivo_) with the peak-to-gene associations identified in the cell line analysis (_in vitro_). More specifically, we identified putative enhancer-target gene pairs in each setting by screening for significant peak-to-gene associations with effect sizes greater than zero. We performed this analysis by subtype (Basal-like BC _in vitro_ v. _in vivo_ and Luminal BC _in vitro_ v. _in vivo_) and visualized the overlaps of unique enhancer-regulated genes, unique enhancers, and enhancer-target gene pairs between _in vitro_ and _in vivo_ subtype-specific BC cells in the form of Venn diagrams. 
+Next, we performed a comparative analysis of the peak-to-gene associations identified in the patient analyses (_in vivo_) with the peak-to-gene associations identified in the cell line analysis (_in vitro_). More specifically, we identified putative enhancer-target gene pairs in each setting by screening for significant peak-to-gene associations with effect sizes greater than zero. We performed this analysis by subtype (Basal-like BC _in vitro_ v. _in vivo_ and Luminal BC _in vitro_ v. _in vivo_) and visualized the overlaps of unique enhancer-regulated genes between _in vitro_ and _in vivo_ subtype-specific BC cells in the form of Venn diagrams. 
 
 Similar to the Basal-like and Luminal subtype patient analyses, we performed a gene set over-representation/enrichment analysis of the shared enhancer-regulated genes between _in vitro_ and _in vivo_ subtype-specific BC cells. 
 
