@@ -6,7 +6,12 @@ Code used for the survival analyses and Kaplan-Meier plots may be provided upon 
 
 Code used for the copy number analyses and CNV landscape plots may be provided upon request. 
 
-## Evaulating the essentialitu of HEY1 and CRABP2
+## Analysis of CRISPR dependency scores
+
+To evaluate the essentiality of the genes of interest, we visualized the distribution of CRISPR dependency scores in subtype-specific BC cell lines from the DepMap portal. Additionally, to confirm the expression of the genes of interest in the same cell lines, we visualized the levels of expression as measured by RNA-seq (TPM). 
+
+The Slurm and R scripts below were used to generate the dot plots of CRISPR dependency scores and RNA-seq expression box plots for subtype-specific BC cell lines from the DepMap portal
+
 ## scATAC-seq processing and integration with scRNA-seq
 
 To analyze the scATAC-seq cells from all cell line samples (HCC1143, SUM149PT, MCF7, and T47D), we screened for scATAC-seq cells derived from cell line samples (excluding patient samples). We then carried out dimensionality reduction and gene scoring before transferring cell line identity labels and gene expression profiles from the multi-sample scRNA-seq dataset using Seurat's CCA-based cross-modality integration approach. Note that we leveraged the ground truth identities of scATAC-seq cells to assess the performance of the integration procedure by calculating the percentage of scATAC-seq cells correctly assigned to their true cell line identity. After the integration procedure, we called peaks in the scATAC-seq data to identify possible regulatory elements located in regions of accessible chromatin. 
