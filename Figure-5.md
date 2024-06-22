@@ -6,7 +6,7 @@ Code used for the survival analyses and Kaplan-Meier plots may be provided upon 
 
 Code used for the copy number analyses and CNV landscape plots may be provided upon request. 
 
-## Analysis of CRISPR dependency scores
+## Evaluating the essentiality of genes of interest
 
 To evaluate the essentiality of the genes of interest, we visualized the distribution of CRISPR dependency scores in subtype-specific BC cell lines from the DepMap portal. Additionally, to confirm the expression of the genes of interest in the same cell lines, we visualized their levels of expression as measured by RNA-seq (TPM). 
 
