@@ -42,4 +42,4 @@ We also investigated the distributions of linked genes per enhancer, and vice ve
 The Slurm and R scripts below were used to generate all of the visualizations described above: 
 
 * [scripts/Cell_Line_Cohort_Results-Revised.sh](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/main/scripts/Cell_Line_Cohort_Results-Revised.sh)
-* [scripts/Cell_Line_Cohort_Results.R](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/a5b56687f8ff5c2bde23fde42839ee367887d2b6/scripts/Cell_Line_Cohort_Results.R)
+* [scripts/Cell_Line_Cohort_Results-Revised.R](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/main/scripts/Cell_Line_Cohort_Results-Revised.R)
