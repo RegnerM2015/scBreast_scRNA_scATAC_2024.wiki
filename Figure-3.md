@@ -6,5 +6,5 @@ To zoom in on a specific example of a cancer-specific peak-to-gene association, 
 
 The Slurm and R scripts below were used to generate these visualizations in the Basal-like subtype analysis:
 
-* [scripts/Basal_Cohort_Results-updates.sh](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/main/scripts/Basal_Cohort_Results-updates.sh)
-* [scripts/Basal_Cohort_Results-updates.R](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/main/scripts/Basal_Cohort_Results-updates.R)
+* [scripts/Basal_Cohort_Results-updates-Revised-updated.sh](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/main/scripts/Basal_Cohort_Results-updates-Revised-updated.sh)
+* [scripts/Basal_Cohort_Results-updates-Revised-updated.R](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/main/scripts/Basal_Cohort_Results-updates-Revised-updated.R)
