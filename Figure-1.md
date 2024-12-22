@@ -133,5 +133,5 @@ Moreover, we performed a pseudo-bulk transcriptome clustering analysis to infer 
 
 The Slurm and R scripts below were used to perform the pseudo-bulk clustering analysis, shown in Supplement, and generate the UMAP plots as well as the proportion bar charts shown in main Figure 1: 
 
-* [scripts/Full_Cohort_Results.sh](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/01642a975843c3b52b3a12115aad0be8586eb7e4/scripts/Full_Cohort_Results.sh)
-* [scripts/Full_Cohort_Results.R](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/01642a975843c3b52b3a12115aad0be8586eb7e4/scripts/Full_Cohort_Results.R)
+* [scripts/Full_Cohort_Results-Revised.sh](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/main/scripts/Full_Cohort_Results-Revised.sh)
+* [scripts/Full_Cohort_Results-Revised.R](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/main/scripts/Full_Cohort_Results-Revised.R)
