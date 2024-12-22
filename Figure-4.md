@@ -39,5 +39,5 @@ Again, we showed a specific example of a cancer-specific peak-to-gene associatio
 
 The Slurm and R scripts below were used to perform the differential gene expression and peak accessibility testing as well as generate all of the visualizations described above. 
 
-* [scripts/Luminal_Cohort_Results-updates.sh](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/main/scripts/Luminal_Cohort_Results-updates.sh)
-* [scripts/Luminal_Cohort_Results-updates.R](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/main/scripts/Luminal_Cohort_Results-updates.R)
+* [scripts/Luminal_Cohort_Results-updates-Revised-updated.sh](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/main/scripts/Luminal_Cohort_Results-updates-Revised-updated.sh)
+* [scripts/Luminal_Cohort_Results-updates-Revised-updated.R](https://github.com/RegnerM2015/scBreast_scRNA_scATAC_2024/blob/main/scripts/Luminal_Cohort_Results-updates-Revised-updated.R)
