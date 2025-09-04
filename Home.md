@@ -10,6 +10,6 @@ To pull the latest version of the Docker image, you may run the following comman
 docker pull regnerm/scbreast_2023:1.8.0
 ```
 ## Data availability
-Processed data will be made publicly available at GEO (https://www.ncbi.nlm.nih.gov/geo/) after publication. 
+Processed data available at GEO (https://www.ncbi.nlm.nih.gov/geo/). 
 
-Raw data will be available with controlled access at dbGaP (https://www.ncbi.nlm.nih.gov/gap/).
+Raw data available with controlled access at dbGaP (https://www.ncbi.nlm.nih.gov/gap/).
